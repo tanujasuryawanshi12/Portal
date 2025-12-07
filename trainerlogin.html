@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(to right, deepskyblue, blueviolet);
+        }
+
+        .cont{
+            width: 100%;
+            height: 650px;
+            display: flex;
+             justify-content: center;
+             align-items: center; 
+        }
+        .form{
+            width: 500px;
+            height: 400px;
+            /* border:1px solid black; */
+            text-align: center;
+            padding: 10px;
+        }
+        .box{
+            width: 500px;
+            /* height: 200px; */
+            box-shadow: 3px 8px 8px 0px  rgb(66, 66, 200);
+            padding: 15px;
+           
+        }
+        .ip{
+            
+            border: 1px solid black;
+            border-radius: 40px;
+            padding: 7px 20px;  
+            background-color: transparent;
+            margin-top: 20px;
+             box-shadow: 0px 8px 8px 0px  rgb(66, 66, 200);
+        }
+        .buttons{
+            margin-top: 30px;
+            /* border: 1px solid black; */
+            
+        }
+
+        .login-btn{
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 40px;
+            padding: 15px 45px;
+            margin-right: 30px;
+            
+        }
+        .login-btn a{
+            text-decoration: none;
+            color:white;
+        }
+        .cancel-btn{
+
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 40px;
+            padding: 15px 45px;
+            
+
+        }
+        .cancel-btn a{
+             text-decoration: none;
+            color:white;
+        }
+        label{
+            margin-right: 40px;
+        }
+
+        @media (max-width:550px) {
+            .form{
+                width: 350px;
+            }
+            .box{
+                width: 300px;
+            }
+            label{
+                margin-right: 15px;
+            }
+            .ip{
+                width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cont">
+               <div class="form">
+                   <h1>TRAINER LOG IN</h1>
+                   <div class="box">
+                    <form>
+                        <label for=""     >USERNAME:=</label>
+                        <input type="text" class="ip"><br>
+
+                        <label for=""     >PASSWORD:=</label>
+                        <input type="text" class="ip">
+                        <div class="buttons">
+                            <button class="login-btn"><a href="">Login</a></button>
+                        <button class="cancel-btn"><a href="index.html">Cancel</a></button>
+                        </div>
+                    </form>
+                   </div>
+               </div>
+    </div>
+</body>
+</html>
